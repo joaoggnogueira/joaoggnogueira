@@ -7,17 +7,16 @@ Juntando todos projetos, já desenvolvi coisas que já chegaram á milhões de p
 
 ## Sobre
 
-- 🌱 Estou atualmente estudando **AI Agents**
+- 🌱 Estou atualmente estudando **Infraestrutura**
 - 👯 Estou a procura de **projetos na área de Educação e Jogos**
-- 💬 Pode me perguntar sobre **Desenvolvimento Frontend**
+- 💬 Pode me perguntar sobre **Segurança Web**
 - 📫 Você pode me encotrar usando o email **joaogabriel.sveen@gmail.com**
-- ⚡ Fato Curioso: **98% do que uso hoje aprendi por conta própria**
 
 ## Habilidades e Tecnologias
 
 - **Languages:** NodeJS, PHP, Java, Python, Ruby, C, C++ 
 - **Frameworks:** Nuxt, Next, Vue, ReactJS, React Native, IONIC, CodeIgniter, Rails
-- **Tools:** Typescript, ExpressJS, AWS EC2/Cloundfront/EB/S3/CM/LAMBDA/SES, Firebase Functions/Storage/Hosting, LangChain, PenTest
+- **Tools:** Typescript, ExpressJS, AWS EC2/Cloundfront/ELB/S3/CM/LAMBDA/SES, Firebase Functions/Storage/Hosting, LangChain, PenTest
 - **Databases:** MongoDB, MySQL
 
 ## Projetos
