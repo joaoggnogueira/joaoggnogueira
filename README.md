@@ -7,6 +7,7 @@ Juntando todos projetos, já desenvolvi coisas que já chegaram á milhões de p
 
 ## Sobre
 
+- Portfólio: [**Clique aqui**](https://joao.devn.com.br/)
 - 🌱 Estou atualmente estudando **Infraestrutura**
 - 👯 Estou a procura de **projetos na área de Educação e Jogos**
 - 💬 Pode me perguntar sobre **Segurança Web**
